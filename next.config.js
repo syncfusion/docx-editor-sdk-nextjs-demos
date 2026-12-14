@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+    devIndicators: false,
+    distDir: process.env.NEXT_DIST_DIR || '.next',
     basePath: process.env.NEXT_PUBLIC_BASE_PATH,
     async redirects() {
         return [

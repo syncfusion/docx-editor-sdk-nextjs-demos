@@ -42,6 +42,9 @@ gulp.task('serve', gulp.series('styles', 'src-ship', function (done) {
     var nextCli = require.resolve('next/dist/bin/next');
     var server = spawn(process.execPath, [nextCli, 'dev'], {
         cwd: projectRoot,
+        env: Object.assign({}, process.env, {
+            NEXT_DIST_DIR: process.env.NEXT_DIST_DIR || '.next-gulp'
+        }),
         stdio: 'inherit'
     });
     var finished = false;

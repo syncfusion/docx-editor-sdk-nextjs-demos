@@ -22,6 +22,6 @@
       "@/*": ["./src/*", "./public/*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "next.config.js"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "next.config.js", ".next-gulp/types/**/*.ts"],
   "exclude": ["node_modules"]
 }

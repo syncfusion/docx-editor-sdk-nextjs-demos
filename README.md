@@ -1,18 +1,32 @@
-# docx-editor-sdk-react-nextjs-demos
+# ej2-documenteditor-react-nextjs-samples
 
-React Nextjs sample demos showcasing the Syncfusion Document Editor SDK.
+Next.js sample demos showcasing the Syncfusion React Document Editor Component.
 
 ## Prerequisites
-
-- Node.js (v18 or later)
+- Node.js (v18.17 or later)
 
 ## To Run the Samples
 
-1. Install dependencies and start the local server:
+### Step 1: Install Dependencies
 
 ```bash
 npm install
+```
+
+### Step 2: Start the Local Development Server
+
+```bash
 npx serve
 ```
 
-2. Open http://localhost:3000/demos/docx-editor/nextjs/tailwind3/document-editor/default in your browser to view the demos.
+This command starts the Next.js development server.
+
+### Step 3: Open the Samples in Your Browser
+
+Navigate to:
+
+```text
+http://localhost:3000/nextjs
+```
+
+You can now explore and test the samples locally.
